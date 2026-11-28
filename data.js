@@ -23,6 +23,10 @@ const fig = (src, alt, caption, size = "") => ({ src, alt, caption, size });
 export const parts = [
   {
     id: "part-one", short: "Part 1", title: "ATP & respiration foundations", range: "C1.2.1–C1.2.6 · SL core + practical thinking",
+    keyTerms: keyTerms.slice(0, 7).concat([
+      { en: "Ventilation", zh: "通氣", meaning: "Moving air in and out of the lungs; it is different from cell respiration." },
+      { en: "Gas exchange", zh: "氣體交換", meaning: "Swapping gases between an organism or cell and its environment across a respiratory surface." }
+    ]),
     objectives: {
       what: "Explain ATP structure and properties, the ATP–ADP cycle, cellular work, respiration as intracellular oxidation, aerobic versus anaerobic pathways, and respirometer measurements.",
       why: "Cells need a rapidly regenerated energy currency and a controlled way to transfer energy from carbon compounds without losing it all as heat.",
@@ -44,6 +48,7 @@ export const parts = [
   },
   {
     id: "part-two", short: "Part 2", title: "HL pathways & chemiosmosis", range: "C1.2.7–C1.2.17 · Higher Level pathway map",
+    keyTerms: keyTerms.slice(7),
     objectives: {
       what: "Trace redox and NAD, the four stages of glycolysis, fermentation, the link reaction, Krebs cycle, electron transport, chemiosmosis, oxygen’s role, lipid oxidation and RQ.",
       why: "Respiration is a linked energy-transfer system: hydrogen carriers deliver electrons to a gradient-making chain, and that gradient drives ATP synthase.",
