@@ -27,6 +27,9 @@ body { margin: 0; min-width: 320px; background: var(--paper); font-size: 24px; }
 a { color: inherit; }
 button { font: inherit; }
 p, li, a, button, figcaption, label, span, input { font-size: inherit; }
+sup, sub { position: relative; font-size: .72em; line-height: 0; vertical-align: baseline; }
+sup { top: -.5em; }
+sub { bottom: -.25em; }
 img { display: block; max-width: 100%; }
 
 .skip-link { position: absolute; left: -10000px; top: 8px; z-index: 50; background: var(--sun); padding: 12px 18px; border-radius: 12px; }
@@ -153,6 +156,9 @@ img { display: block; max-width: 100%; }
 .source-blog-copy .source-blog-dek { color: var(--jade-deep); font-weight: 700; }
 .source-blog .learning-figure { align-self: start; margin: 0; }
 .source-blog .learning-figure img { height: auto; max-height: 430px; }
+.source-blog-respirometer { grid-template-columns: minmax(0, .9fr) minmax(400px, 1.1fr); align-items: start; }
+.source-blog-respirometer .learning-figure { align-self: stretch; display: flex; flex-direction: column; justify-content: center; }
+.source-blog-respirometer .learning-figure img { width: 100%; height: clamp(390px, 38vw, 560px); max-height: none; object-fit: contain; }
 .comparison-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin: 18px 0; }
 .comparison-item { display: flex; flex-direction: column; gap: 5px; padding: 14px; border-radius: 14px; background: rgba(255,255,255,.8); border: 1px solid #d6e2d8; }
 .comparison-item strong { color: var(--jade-deep); }
@@ -260,6 +266,8 @@ img { display: block; max-width: 100%; }
   .learning-figure img { max-height: 340px; }
   .figure-gallery .learning-figure img { height: 300px; }
   .source-blog { grid-template-columns: 1fr; padding: 18px; }
+  .source-blog-respirometer { grid-template-columns: 1fr; }
+  .source-blog-respirometer .learning-figure img { height: clamp(320px, 78vw, 440px); }
   .source-blog-copy h4 { font-size: 28px; }
   .comparison-grid { grid-template-columns: 1fr; }
   .quiz-heading { flex-wrap: wrap; }
