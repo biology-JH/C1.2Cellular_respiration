@@ -288,6 +288,15 @@ img { display: block; max-width: 100%; }
   .figure-gallery .learning-figure.figure-large img { height: clamp(300px, 88vw, 400px); }
 }
 
+#learning-blog p,
+#learning-blog li,
+#learning-blog a,
+#learning-blog button,
+#learning-blog figcaption,
+#learning-blog label,
+#learning-blog span,
+#learning-blog input { font-size: 21px; }
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
 }
