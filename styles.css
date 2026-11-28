@@ -147,6 +147,20 @@ img { display: block; max-width: 100%; }
 .figure-gallery .learning-figure.figure-large.figure-tight img { height: auto; max-height: 520px; object-fit: contain; }
 .figure-gallery .learning-figure.figure-large.figure-tight-allosteric img { max-width: 760px; margin-inline: auto; }
 .figure-gallery .learning-figure.figure-large.figure-tight-condensation img { max-height: 340px; }
+.source-blog { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(280px, .85fr); gap: 22px; margin: 24px 0; padding: 24px; border: 1px solid #d8e2d8; border-radius: 22px; background: linear-gradient(135deg, #f1f7ee 0%, #fffdf2 100%); }
+.source-blog-copy h4 { margin: 2px 0 8px; font-size: 30px; line-height: 1.2; letter-spacing: -.035em; }
+.source-blog-copy > p { margin: 0 0 14px; font-size: 24px; line-height: 1.48; }
+.source-blog-copy .source-blog-dek { color: var(--jade-deep); font-weight: 700; }
+.source-blog .learning-figure { align-self: start; margin: 0; }
+.source-blog .learning-figure img { height: auto; max-height: 430px; }
+.comparison-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin: 18px 0; }
+.comparison-item { display: flex; flex-direction: column; gap: 5px; padding: 14px; border-radius: 14px; background: rgba(255,255,255,.8); border: 1px solid #d6e2d8; }
+.comparison-item strong { color: var(--jade-deep); }
+.comparison-item span { font-size: 22px; line-height: 1.4; }
+.method-note { margin-top: 18px; padding: 16px 18px; border-left: 4px solid var(--coral); border-radius: 0 14px 14px 0; background: rgba(255,255,255,.65); }
+.method-note strong { color: #8f4c39; }
+.method-note ol { margin: 8px 0 0 24px; padding: 0; }
+.method-note li { padding-left: 5px; font-size: 23px; line-height: 1.42; }
 .ib-focus { display: flex; align-items: flex-start; gap: 13px; margin: 18px 0 24px; padding: 15px 17px; border-radius: 13px; background: #eff4ed; }
 .focus-mark { display: grid; place-items: center; flex: 0 0 44px; width: 44px; height: 44px; border-radius: 12px; background: #d5e9d8; color: var(--jade-deep); font: 500 24px/1 'DM Mono', monospace; }
 .ib-focus p { margin: 0; font-size: 24px; line-height: 1.42; }
@@ -245,6 +259,9 @@ img { display: block; max-width: 100%; }
   .figure-gallery { grid-template-columns: 1fr; }
   .learning-figure img { max-height: 340px; }
   .figure-gallery .learning-figure img { height: 300px; }
+  .source-blog { grid-template-columns: 1fr; padding: 18px; }
+  .source-blog-copy h4 { font-size: 28px; }
+  .comparison-grid { grid-template-columns: 1fr; }
   .quiz-heading { flex-wrap: wrap; }
   .quiz-count { width: 100%; margin-left: 54px; }
   .site-footer { align-items: flex-start; flex-direction: column; padding: 27px 22px; }
