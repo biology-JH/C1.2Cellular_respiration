@@ -1,4 +1,4 @@
-import { parts } from "/data.js?v=c12-respiration-2026-11-28";
+import { parts } from "/data.js?v=c12-respiration-review-2026-11-28";
 
 const blog = document.querySelector("#learning-blog");
 const completeStore = "c12-respiration-mastered";
