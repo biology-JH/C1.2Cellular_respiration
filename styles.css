@@ -156,9 +156,13 @@ img { display: block; max-width: 100%; }
 .source-blog-copy .source-blog-dek { color: var(--jade-deep); font-weight: 700; }
 .source-blog .learning-figure { align-self: start; margin: 0; }
 .source-blog .learning-figure img { height: auto; max-height: 430px; }
-.source-blog-respirometer { grid-template-columns: minmax(0, .9fr) minmax(400px, 1.1fr); align-items: start; }
-.source-blog-respirometer .learning-figure { align-self: stretch; display: flex; flex-direction: column; justify-content: center; }
-.source-blog-respirometer .learning-figure img { width: 100%; height: clamp(390px, 38vw, 560px); max-height: none; object-fit: contain; }
+.source-blog-respirometer { display: block; }
+.source-blog-respirometer .source-blog-copy { max-width: 1080px; }
+.source-blog-respirometer .source-blog-copy > p { font-size: 20px; line-height: 1.55; }
+.source-blog-respirometer .learning-figure { width: 100%; margin: 28px 0; padding: 22px; }
+.source-blog-respirometer .learning-figure img { width: 100%; height: clamp(500px, 52vw, 720px); max-height: none; object-fit: contain; }
+.source-blog-respirometer .method-note { margin-top: 28px; font-size: 20px; }
+.source-blog-respirometer .method-note li { font-size: 20px; line-height: 1.55; }
 .comparison-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin: 18px 0; }
 .comparison-item { display: flex; flex-direction: column; gap: 5px; padding: 14px; border-radius: 14px; background: rgba(255,255,255,.8); border: 1px solid #d6e2d8; }
 .comparison-item strong { color: var(--jade-deep); }
@@ -266,8 +270,12 @@ img { display: block; max-width: 100%; }
   .learning-figure img { max-height: 340px; }
   .figure-gallery .learning-figure img { height: 300px; }
   .source-blog { grid-template-columns: 1fr; padding: 18px; }
-  .source-blog-respirometer { grid-template-columns: 1fr; }
-  .source-blog-respirometer .learning-figure img { height: clamp(320px, 78vw, 440px); }
+  .source-blog-respirometer { display: block; }
+  .source-blog-respirometer .learning-figure { padding: 14px; }
+  .source-blog-respirometer .learning-figure img { height: clamp(380px, 92vw, 560px); }
+  .source-blog-respirometer .source-blog-copy > p,
+  .source-blog-respirometer .method-note,
+  .source-blog-respirometer .method-note li { font-size: 20px; }
   .source-blog-copy h4 { font-size: 28px; }
   .comparison-grid { grid-template-columns: 1fr; }
   .quiz-heading { flex-wrap: wrap; }

@@ -32,7 +32,9 @@ function renderFigure(image) { return `<figure class="learning-figure${image.siz
 function renderSourceBlog(source) {
   const comparison = source.comparison ? `<div class="comparison-grid" aria-label="Aerobic and anaerobic comparison">${source.comparison.map((item) => `<div class="comparison-item"><strong>${chem(item.label)}</strong><span>${chem(item.value)}</span></div>`).join("")}</div>` : "";
   const respirometerClass = source.image?.src.includes("respirometer") ? " source-blog-respirometer" : "";
-  return `<section class="source-blog${respirometerClass}" aria-labelledby="source-blog-title"><div class="source-blog-copy"><p class="section-kicker">${chem(source.label)}</p><h4 id="source-blog-title">${chem(source.title)}</h4><p class="source-blog-dek">${chem(source.dek)}</p>${source.paragraphs.map((paragraph) => `<p>${chem(paragraph)}</p>`).join("")}${comparison}<div class="method-note"><strong>Respirometer method</strong><ol>${source.method.map((step) => `<li>${chem(step)}</li>`).join("")}</ol></div></div>${renderFigure(source.image)}</section>`;
+  const label = source.label ? `<p class="section-kicker">${chem(source.label)}</p>` : "";
+  const method = `<div class="method-note"><strong>Respirometer method</strong><ol>${source.method.map((step) => `<li>${chem(step)}</li>`).join("")}</ol></div>`;
+  return `<section class="source-blog${respirometerClass}" aria-labelledby="source-blog-title"><div class="source-blog-copy">${label}<h4 id="source-blog-title">${chem(source.title)}</h4><p class="source-blog-dek">${chem(source.dek)}</p>${source.paragraphs.map((paragraph) => `<p>${chem(paragraph)}</p>`).join("")}${comparison}</div>${renderFigure(source.image)}${method}</section>`;
 }
 function renderPoint(point) {
   const done = mastered.has(point.code); const figures = point.images ? `<div class="figure-gallery">${point.images.map(renderFigure).join("")}</div>` : (point.image ? renderFigure(point.image) : "");
